@@ -13,7 +13,7 @@ Valid GUID of the target OU (default: "Logical Group").
 Primary user of this endpoint. Mandatory for WindowsPhone-Endpoints.
 
 # Output
-Array of Endpoint (see bConnect documentation for more details).
+Array of NewEndpoint (see bConnect documentation for more details).
 
 # Example
     New-bConnectEndpoint -Type WindowsEndpoint -DisplayName "WindowsClient1"
