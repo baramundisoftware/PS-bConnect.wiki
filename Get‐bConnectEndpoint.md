@@ -19,7 +19,7 @@ If set, the result contains a list of installed software.
 If set, the result contains the associated snmp data.
 
 # Output
-Array of Endpoint(see bConnect documentation for more details).
+Array of Endpoint (see bConnect documentation for more details).
 
 # Example
     Get-bConnectEndpoint -EndpointGuid "3983FAA9-DE26-4948-B375-B1CF635BA26B"
