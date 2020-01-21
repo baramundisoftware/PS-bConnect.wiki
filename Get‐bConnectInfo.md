@@ -1,4 +1,4 @@
-Gets info from bConnect.
+Get info from bConnect.
 # Parameters
 none.
 
