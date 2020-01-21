@@ -1,4 +1,4 @@
-Resets bConnect to uninitialized.
+Resets PS-bConnect to not initialized.
 # Parameters
 none.
 
