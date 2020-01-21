@@ -3,4 +3,4 @@ Resets bConnect to uninitialized.
 none.
 
 # Example
-    Reset-bConnect -Server
+    Reset-bConnect
