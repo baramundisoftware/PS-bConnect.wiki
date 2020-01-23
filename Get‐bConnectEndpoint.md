@@ -1,12 +1,12 @@
 Get specified endpoint or all endpoints in given OrgUnit
 # Parameters
-`-EndpointGuid`  
+`-EndpointGuid <GUID>`  
 Valid GUID of a endpoint.
 
-`-OrgUnitGuid`  
+`-OrgUnitGuid <GUID>`  
 Valid GUID of an OrgUnit.
 
-`-Username`  
+`-Username <Username>`  
 Valid Username.
 
 `-PubKey`  
