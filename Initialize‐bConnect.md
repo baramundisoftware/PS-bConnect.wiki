@@ -1,9 +1,9 @@
 Initialize the module with all necessary information.
 # Parameters
-`-Server`  
+`-Server <SERVER>`  
 Hostname/FQDN/IP of the baramundi Management Server.
 
-`-Port`  
+`-Port <PORT>`  
 Port on which bConnect is listening (default: 443).
 
 `-Credentials`  
