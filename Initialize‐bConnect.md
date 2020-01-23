@@ -1,12 +1,12 @@
 Initialize the module with all necessary information.
 # Parameters
-`-Server <Hostname>`  
+`-Server`  
 Hostname/FQDN/IP of the baramundi Management Server.
 
-`-Port <Port>`  
+`-Port`  
 Port on which bConnect is listening (default: 443).
 
-`-Credentials <PSCredential>`  
+`-Credentials`  
 [PSCredential](https://docs.microsoft.com/en-us/dotnet/api/system.management.automation.pscredential) object with permissions in the bMS.  
 You can create credentials with [Get-Credential](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-credential).
 
