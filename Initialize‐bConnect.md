@@ -10,6 +10,8 @@ Port on which bConnect is listening (default: 443).
 [PSCredential](https://docs.microsoft.com/en-us/dotnet/api/system.management.automation.pscredential) object with permissions in the bMS.  
 You can create credentials with [Get-Credential](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-credential).
 
+**Security notice: Do not use common credential, which are also used by other tasks! Create a specific user and password for each script and assign only necessary permissions in the bMS.**
+
 `-AcceptSelfSignedCertificate`  
 Switch to ignore untrusted certificates.
 
